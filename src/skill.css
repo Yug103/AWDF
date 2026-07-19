@@ -1,0 +1,15 @@
+.skill {
+    background-color: white;
+    padding: 20px;
+}
+.skill h2 {
+    color: #333;
+    
+}
+.skill ul {
+    padding-left: 20px;
+}
+.skill li {
+    margin:8px 0;
+    font-size: 18px;
+}
