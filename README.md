@@ -1,16 +1,36 @@
-# React + Vite
+# Modern React Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A sleek, responsive, and dynamic personal portfolio website built with React and Vite. This project demonstrates clean UI/UX design, custom CSS styling, and component-based frontend architecture.
 
-Currently, two official plugins are available:
+## 🚀 Built With
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **[React 19](https://react.dev/)**: For building reusable UI components and managing application state.
+*   **[Vite](https://vitejs.dev/)**: A lightning-fast development server and optimized build tool.
+*   **Vanilla CSS**: Used for complete, tailored control over layout, interactions, and aesthetic design (no CSS frameworks!).
+*   **JavaScript (ES6+)**: Core logic and DOM manipulation functionality.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **Component-Based Architecture**: Modularized codebase separated into organized components (`Header`, `About`, `Skill`, etc.) for high maintainability.
+*   **Dynamic UI & Interactions**: Clean layout focusing on aesthetic design and smooth micro-animations.
+*   **Responsive Design**: Fluid constraints and flexbox/grid layouts ensuring a seamless experience across desktop and mobile devices.
+*   **Fast Loading & Performance**: Built on top of Vite for rapid HMR (Hot Module Replacement) and optimized production builds.
 
-## Expanding the Oxlint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+├── frontend/
+│   ├── public/              # Static assets (images, favicons, etc.)
+│   ├── src/
+│   │   ├── assets/          # Project-specific internal visual assets
+│   │   ├── About.jsx        # About me component
+│   │   ├── App.jsx          # Root application component layout
+│   │   ├── Header.jsx       # Global navigation and header
+│   │   ├── Skill.jsx        # Skills display component
+│   │   ├── main.jsx         # Application entry point binding React to the DOM
+│   │   └── *.css            # Component-scoped and global styling files
+│   ├── index.html           # Main HTML document
+│   ├── package.json         # Project metadata and dependencies
+│   └── vite.config.js       # Vite configuration
+```
+<img width="1405" height="886" alt="image" src="https://github.com/user-attachments/assets/f61d620f-2db1-4da7-86dd-af02db1e8e5e" />
