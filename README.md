@@ -1,16 +1,54 @@
-# React + Vite
+# React Developer Portfolio - Practical 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This project is an extended modern React portfolio application built to demonstrate state management, multi-page routing, and form handling while strictly preserving existing UI/UX designs.
 
-Currently, two official plugins are available:
+## 🚀 Features added in Practical 2
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React Router DOM v6**: Seamless Single Page Application (SPA) navigation without page reloads.
+- **Dynamic Multi-Page Navigation**: Isolated routes for `Home`, `Projects`, `Contact`, and a custom `404 Not Found` fallback page.
+- **Controlled Forms (`useState`)**: Fully controlled Contact form with real-time live preview of entered values (Name, Email, Message).
+- **Live Character Counter**: Dynamic character counter bound to the message textarea.
+- **Component State Toggles**: Interactive toggles including a "Show/Hide Tips" conditional rendering system.
+- **Dark/Light Mode Theme Switcher**: CSS global mode toggling mechanism applied to the `<html/>` root, preserving all original `var(...)` color palettes perfectly.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 18** (Functional Components, Hooks)
+- **Vite** (Build Tool)
+- **React Router DOM v6** (Client-side Routing)
+- **Vanilla CSS** (No External Frameworks like Tailwind)
 
-## Expanding the Oxlint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```
+src/
+├── components/
+│   └── Navbar.jsx        # Navigation & Theme Toggler
+├── pages/
+│   ├── Home.jsx          # Landing page (Header, About, Skills)
+│   ├── Projects.jsx      # Showcases project cards 
+│   ├── Contact.jsx       # Controlled Form logic
+│   └── NotFound.jsx      # Generic 404 Route
+├── App.jsx               # Routes Configuration
+├── main.jsx              # BrowserRouter Context Entry
+├── theme.css             # Theme mode styling variables
+└── ...
+```
+
+## 💻 Running Locally
+
+1. Install modules:
+   ```bash
+   npm install
+   ```
+
+2. Start the Vite Development Server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open your browser and navigate to the localhost port provided (usually `http://localhost:5173`).
+
+---
+
+*This branch (`practical2`) acts as a direct continuation of the first practical design, satisfying all functional requirements without destructively altering prior CSS footprints.*
