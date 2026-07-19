@@ -20,7 +20,7 @@ This project is an extended modern React portfolio application built to demonstr
 
 ## 📁 Project Structure
 
-```
+```text
 src/
 ├── components/
 │   └── Navbar.jsx        # Navigation & Theme Toggler
@@ -33,22 +33,13 @@ src/
 ├── main.jsx              # BrowserRouter Context Entry
 ├── theme.css             # Theme mode styling variables
 └── ...
+
+
 ```
+<img width="1401" height="907" alt="image" src="https://github.com/user-attachments/assets/86bd7124-aedb-4ee1-9e4d-89bfe232d4e5" />
 
-## 💻 Running Locally
+<img width="1397" height="816" alt="image" src="https://github.com/user-attachments/assets/312f6d42-9b98-4e7c-af98-d78c97ecd448" />
 
-1. Install modules:
-   ```bash
-   npm install
-   ```
+<img width="1427" height="895" alt="image" src="https://github.com/user-attachments/assets/3a0ab9e1-0f58-41e1-a349-2aede52fc99a" />
 
-2. Start the Vite Development Server:
-   ```bash
-   npm run dev
-   ```
 
-3. Open your browser and navigate to the localhost port provided (usually `http://localhost:5173`).
-
----
-
-*This branch (`practical2`) acts as a direct continuation of the first practical design, satisfying all functional requirements without destructively altering prior CSS footprints.*
